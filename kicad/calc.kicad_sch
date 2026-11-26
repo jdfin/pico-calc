@@ -1,0 +1,321 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2f6c0304-9be2-4844-91a5-4935883900a0")
+	(paper "A")
+	(lib_symbols)
+	(rectangle
+		(start 132.08 78.74)
+		(end 147.32 86.36)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "03323101-f09c-4ee3-9742-ef30997de3db")
+	)
+	(rectangle
+		(start 132.08 129.54)
+		(end 147.32 137.16)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cb76d19e-bc6c-44c4-b2da-c0af448d2f8b")
+	)
+	(text "Display\nPanel"
+		(exclude_from_sim no)
+		(at 139.7 82.804 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1ff547e3-c83a-414b-80f1-b089310452b3")
+	)
+	(text "USB-C"
+		(exclude_from_sim no)
+		(at 170.18 108.204 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2599e119-31fd-4c05-a918-a268b72944c3")
+	)
+	(text "Battery"
+		(exclude_from_sim no)
+		(at 139.7 133.604 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9ca3f86b-3622-4529-bd4b-c20f9653a101")
+	)
+	(polyline
+		(pts
+			(xy 166.37 106.68) (xy 167.64 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f591a45-df09-44ad-99a1-9139feb41b8d")
+	)
+	(polyline
+		(pts
+			(xy 111.76 107.95) (xy 124.46 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "495313bb-b0fb-46b1-97a5-b324dbb09446")
+	)
+	(polyline
+		(pts
+			(xy 123.19 109.22) (xy 124.46 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59a47659-5ca0-489f-9484-f8eed83f164e")
+	)
+	(polyline
+		(pts
+			(xy 139.7 88.9) (xy 139.7 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62ab5df5-5a60-4b41-bf23-6a3ff5f5242f")
+	)
+	(polyline
+		(pts
+			(xy 138.43 118.11) (xy 139.7 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7371982d-35a0-443a-b970-1abd7cda52c3")
+	)
+	(polyline
+		(pts
+			(xy 138.43 125.73) (xy 139.7 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d04b643-9116-4449-85f7-6e45d990f7a0")
+	)
+	(polyline
+		(pts
+			(xy 166.37 109.22) (xy 167.64 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a65a778-99e9-4c91-b32e-a24a09f875c3")
+	)
+	(polyline
+		(pts
+			(xy 123.19 106.68) (xy 124.46 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93cbc8fd-9b12-4d01-a956-ec3b125707b9")
+	)
+	(polyline
+		(pts
+			(xy 154.94 107.95) (xy 167.64 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b38ee91b-06fd-4b4a-bc3e-a1c36c68b723")
+	)
+	(polyline
+		(pts
+			(xy 139.7 127) (xy 140.97 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6aca002-4a4f-47bf-a197-009dca957052")
+	)
+	(polyline
+		(pts
+			(xy 156.21 109.22) (xy 154.94 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb4e9ee7-03c5-4a1e-9cab-ea1e6cc72d15")
+	)
+	(polyline
+		(pts
+			(xy 139.7 127) (xy 139.7 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c401bb63-f0fc-4b1e-9f38-1204a2bd3a02")
+	)
+	(polyline
+		(pts
+			(xy 140.97 118.11) (xy 139.7 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d05c3cf5-c1fc-4a96-8a5f-e587556a5bb8")
+	)
+	(polyline
+		(pts
+			(xy 139.7 88.9) (xy 140.97 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd9fdfdf-1d56-43f2-a9d4-a4bfa4d65a6e")
+	)
+	(polyline
+		(pts
+			(xy 156.21 106.68) (xy 154.94 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f04e4241-2d34-4101-b90d-ff7292d5a3cc")
+	)
+	(polyline
+		(pts
+			(xy 138.43 90.17) (xy 139.7 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa991c7f-0c7c-4289-843f-9501533d896e")
+	)
+	(sheet
+		(at 127 101.6)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920")
+		(property "Sheetname" "Main Board"
+			(at 127 101.0154 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "main_board.kicad_sch"
+			(at 127 114.783 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "calc"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 83.82 101.6)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c8ff9035-368f-4a63-89b4-b52898781f04")
+		(property "Sheetname" "Keyboard"
+			(at 83.82 101.0154 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "keyboard.kicad_sch"
+			(at 83.82 114.783 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "calc"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
