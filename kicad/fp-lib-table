@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "Button_Switch_SMD-Project") (type "KiCad") (uri "${KIPRJMOD}/footprints/Button_Switch_SMD.pretty") (options "") (descr ""))
 	(lib (name "Diode_SMD-Project") (type "KiCad") (uri "${KIPRJMOD}/footprints/Diode_SMD.pretty") (options "") (descr ""))
+	(lib (name "Connector_Hirose-Project") (type "KiCad") (uri "${KIPRJMOD}/footprints/Connector_Hirose.pretty") (options "") (descr ""))
 )
