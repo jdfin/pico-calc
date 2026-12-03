@@ -2178,6 +2178,195 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_2_Bridged"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Bridged"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_0_1"
+				(rectangle
+					(start -0.508 0.508)
+					(end 0.508 -0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Jumper:SolderJumper_2_Open"
 			(pin_numbers
 				(hide yes)
@@ -3086,12 +3275,12 @@
 	)
 	(text "To GND pin\nof CAT4104"
 		(exclude_from_sim no)
-		(at 195.58 111.76 0)
+		(at 198.12 114.3 0)
 		(effects
 			(font
 				(size 1.016 1.016)
 			)
-			(justify right)
+			(justify top)
 		)
 		(uuid "d9940ab9-18c0-42c7-b51e-19384b765324")
 	)
@@ -4614,7 +4803,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR0111")
 					(unit 1)
 				)
@@ -4692,7 +4881,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR074")
 					(unit 1)
 				)
@@ -4828,7 +5017,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "R19")
 					(unit 1)
 				)
@@ -4906,7 +5095,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR083")
 					(unit 1)
 				)
@@ -4984,7 +5173,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR094")
 					(unit 1)
 				)
@@ -5062,7 +5251,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR056")
 					(unit 1)
 				)
@@ -5140,7 +5329,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR0109")
 					(unit 1)
 				)
@@ -5218,7 +5407,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR086")
 					(unit 1)
 				)
@@ -5340,7 +5529,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "U6")
 					(unit 1)
 				)
@@ -5576,7 +5765,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "C24")
 					(unit 1)
 				)
@@ -5654,7 +5843,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR087")
 					(unit 1)
 				)
@@ -5662,7 +5851,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
+		(lib_id "Jumper:SolderJumper_2_Bridged")
 		(at 180.34 99.06 0)
 		(unit 1)
 		(body_style 1)
@@ -5673,28 +5862,26 @@
 		(dnp no)
 		(uuid "84d91537-d4f1-41e5-af78-6ea576f7dbec")
 		(property "Reference" "JP5"
-			(at 180.086 101.6 0)
+			(at 180.34 97.028 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "20"
-			(at 180.594 101.6 0)
+		(property "Value" "20mA"
+			(at 180.34 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
 			(at 180.34 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5706,7 +5893,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 106.68 0)
+			(at 180.34 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5716,7 +5903,7 @@
 				)
 			)
 		)
-		(property "Description" "Solder Jumper, 2-pole, open"
+		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
 			(at 180.34 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5724,50 +5911,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" ""
-			(at 180.34 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 180.34 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 180.34 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Mfg Link" ""
-			(at 180.34 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
 				)
 			)
 		)
@@ -5779,7 +5922,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "JP5")
 					(unit 1)
 				)
@@ -5857,7 +6000,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR068")
 					(unit 1)
 				)
@@ -5935,7 +6078,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR054")
 					(unit 1)
 				)
@@ -6013,7 +6156,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR089")
 					(unit 1)
 				)
@@ -6249,7 +6392,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "C30")
 					(unit 1)
 				)
@@ -6386,7 +6529,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "C25")
 					(unit 1)
 				)
@@ -6522,7 +6665,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "R22")
 					(unit 1)
 				)
@@ -6758,7 +6901,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "C29")
 					(unit 1)
 				)
@@ -6836,7 +6979,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR0110")
 					(unit 1)
 				)
@@ -7060,7 +7203,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "J12")
 					(unit 1)
 				)
@@ -7138,7 +7281,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR085")
 					(unit 1)
 				)
@@ -7216,7 +7359,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR084")
 					(unit 1)
 				)
@@ -7235,28 +7378,26 @@
 		(dnp no)
 		(uuid "e944350e-50a8-4c2a-ad0c-f5f5365b2c5d")
 		(property "Reference" "JP8"
-			(at 180.086 109.22 0)
+			(at 180.34 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "TBD"
-			(at 180.594 109.22 0)
+			(at 180.34 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Footprint" ""
 			(at 180.34 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -7289,50 +7430,6 @@
 				)
 			)
 		)
-		(property "Notes" ""
-			(at 180.34 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 180.34 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 180.34 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Mfg Link" ""
-			(at 180.34 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "8217ddea-a414-4025-9476-286ce7900fac")
 		)
@@ -7341,7 +7438,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "JP8")
 					(unit 1)
 				)
@@ -7419,7 +7516,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR073")
 					(unit 1)
 				)
@@ -7497,7 +7594,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR082")
 					(unit 1)
 				)
@@ -7575,7 +7672,7 @@
 		)
 		(instances
 			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/c2f9ab83-1a9b-42c4-b09b-67e5f3fdf920/4de9590a-9bf0-4882-8eb1-349ba649bb04"
+				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/4de9590a-9bf0-4882-8eb1-349ba649bb04"
 					(reference "#PWR097")
 					(unit 1)
 				)
