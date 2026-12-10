@@ -80,7 +80,7 @@
 				)
 			)
 		)
-		(property "F_Value" "FUNC"
+		(property "F_Function" "FUNC"
 			(at 0 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90,7 +90,7 @@
 				)
 			)
 		)
-		(property "G_Value" "GUNC"
+		(property "G_Function" "GUNC"
 			(at 0 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)

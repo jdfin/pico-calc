@@ -284,7 +284,7 @@
 					)
 				)
 			)
-			(property "F_Value" "FUNC"
+			(property "F_Function" "FUNC"
 				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -294,7 +294,7 @@
 					)
 				)
 			)
-			(property "G_Value" "GUNC"
+			(property "G_Function" "GUNC"
 				(at 0 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3430,8 +3430,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "GTO"
+		(property "Value" "B3S-1000P"
 			(at 182.88 52.705 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3473,6 +3474,16 @@
 				)
 			)
 		)
+		(property "Function" "GTO"
+			(at 182.88 52.705 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 182.88 59.69 0)
 			(show_name no)
@@ -3484,7 +3495,7 @@
 				)
 			)
 		)
-		(property "F_Value" "ENG"
+		(property "F_Function" "ENG"
 			(at 182.88 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3494,13 +3505,46 @@
 				)
 			)
 		)
-		(property "G_Value" ""
+		(property "G_Function" ""
 			(at 182.88 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 182.88 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 182.88 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 182.88 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -3541,8 +3585,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "5"
+		(property "Value" "B3S-1000P"
 			(at 198.12 113.665 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3584,6 +3629,16 @@
 				)
 			)
 		)
+		(property "Function" "5"
+			(at 198.12 113.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 198.12 120.65 0)
 			(show_name no)
@@ -3595,7 +3650,7 @@
 				)
 			)
 		)
-		(property "F_Value" "cos"
+		(property "F_Function" "cos"
 			(at 198.12 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3605,13 +3660,46 @@
 				)
 			)
 		)
-		(property "G_Value" "cos^{-1}"
+		(property "G_Function" "cos^{-1}"
 			(at 198.12 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 198.12 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 198.12 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 198.12 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -3652,8 +3740,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "."
+		(property "Value" "B3S-1000P"
 			(at 198.12 144.145 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3695,6 +3784,16 @@
 				)
 			)
 		)
+		(property "Function" "."
+			(at 198.12 144.145 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 198.12 151.13 0)
 			(show_name no)
@@ -3706,7 +3805,7 @@
 				)
 			)
 		)
-		(property "F_Value" "LAST x"
+		(property "F_Function" "LAST x"
 			(at 198.12 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3716,13 +3815,46 @@
 				)
 			)
 		)
-		(property "G_Value" "π"
+		(property "G_Function" "π"
 			(at 198.12 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 198.12 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 198.12 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 198.12 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -3763,8 +3895,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "+"
+		(property "Value" "B3S-1000P"
 			(at 132.08 113.665 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3806,6 +3939,16 @@
 				)
 			)
 		)
+		(property "Function" "+"
+			(at 132.08 113.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 132.08 120.65 0)
 			(show_name no)
@@ -3817,7 +3960,7 @@
 				)
 			)
 		)
-		(property "F_Value" "x≥y"
+		(property "F_Function" "x≥y"
 			(at 132.08 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3827,13 +3970,46 @@
 				)
 			)
 		)
-		(property "G_Value" "x≥0"
+		(property "G_Function" "x≥0"
 			(at 132.08 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 132.08 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 132.08 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 132.08 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -3874,8 +4050,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R/S"
+		(property "Value" "B3S-1000P"
 			(at 233.68 144.145 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3917,6 +4094,16 @@
 				)
 			)
 		)
+		(property "Function" "R/S"
+			(at 233.68 144.145 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 233.68 151.13 0)
 			(show_name no)
@@ -3928,7 +4115,7 @@
 				)
 			)
 		)
-		(property "F_Value" "PAUSE"
+		(property "F_Function" "PAUSE"
 			(at 233.68 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3938,13 +4125,46 @@
 				)
 			)
 		)
-		(property "G_Value" "NOP"
+		(property "G_Function" "NOP"
 			(at 233.68 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 233.68 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 233.68 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 233.68 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -4072,6 +4292,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 66.04 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 66.04 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 66.04 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9f0660eb-a02d-4ef3-ae72-ded23307723e")
 		)
@@ -4109,8 +4362,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "÷"
+		(property "Value" "B3S-1000P"
 			(at 132.08 144.145 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4152,6 +4406,16 @@
 				)
 			)
 		)
+		(property "Function" "÷"
+			(at 132.08 144.145 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 132.08 151.13 0)
 			(show_name no)
@@ -4163,7 +4427,7 @@
 				)
 			)
 		)
-		(property "F_Value" "x=y"
+		(property "F_Function" "x=y"
 			(at 132.08 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4173,13 +4437,46 @@
 				)
 			)
 		)
-		(property "G_Value" "x=0"
+		(property "G_Function" "x=0"
 			(at 132.08 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 132.08 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 132.08 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 132.08 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -4307,6 +4604,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 55.88 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 55.88 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 55.88 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4948f44c-c554-4e8c-afeb-dc5ed882cd8f")
 		)
@@ -4344,8 +4674,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "CLx"
+		(property "Value" "B3S-1000P"
 			(at 233.68 83.185 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4387,6 +4718,16 @@
 				)
 			)
 		)
+		(property "Function" "CLx"
+			(at 233.68 83.185 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 233.68 90.17 0)
 			(show_name no)
@@ -4398,7 +4739,7 @@
 				)
 			)
 		)
-		(property "F_Value" "STK"
+		(property "F_Function" "STK"
 			(at 233.68 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4408,13 +4749,46 @@
 				)
 			)
 		)
-		(property "G_Value" "GRD"
+		(property "G_Function" "GRD"
 			(at 233.68 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 233.68 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 233.68 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 233.68 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -4542,6 +4916,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 86.36 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 86.36 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 86.36 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a302c255-4914-43c0-9d31-05d82869ff13")
 		)
@@ -4666,6 +5073,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 55.88 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 55.88 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 55.88 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0ec6fc9c-51cf-44dd-b561-3790eb9866a0")
 		)
@@ -4703,8 +5143,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "f"
+		(property "Value" "B3S-1000P"
 			(at 208.28 52.705 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4746,6 +5187,16 @@
 				)
 			)
 		)
+		(property "Function" "f"
+			(at 208.28 52.705 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 208.28 59.69 0)
 			(show_name no)
@@ -4757,7 +5208,7 @@
 				)
 			)
 		)
-		(property "F_Value" ""
+		(property "F_Function" ""
 			(at 208.28 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4767,13 +5218,46 @@
 				)
 			)
 		)
-		(property "G_Value" ""
+		(property "G_Function" ""
 			(at 208.28 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 208.28 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 208.28 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 208.28 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -4901,6 +5385,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 76.2 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 76.2 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 76.2 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4ec2e6ba-e830-4e25-ab40-12e5664af1b7")
 		)
@@ -4938,8 +5455,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "RCL"
+		(property "Value" "B3S-1000P"
 			(at 208.28 67.945 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4981,6 +5499,16 @@
 				)
 			)
 		)
+		(property "Function" "RCL"
+			(at 208.28 67.945 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 208.28 74.93 0)
 			(show_name no)
@@ -4992,7 +5520,7 @@
 				)
 			)
 		)
-		(property "F_Value" ""
+		(property "F_Function" ""
 			(at 208.28 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5002,13 +5530,46 @@
 				)
 			)
 		)
-		(property "G_Value" ""
+		(property "G_Function" ""
 			(at 208.28 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 208.28 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 208.28 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 208.28 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5136,6 +5697,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 66.04 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 66.04 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 66.04 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ce43c05b-a538-4ead-b5da-b3c624c3b1ce")
 		)
@@ -5260,6 +5854,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 86.36 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 86.36 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 86.36 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1fc5e44c-7285-4fc1-a90e-f8d2a5391db5")
 		)
@@ -5297,8 +5924,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "3"
+		(property "Value" "B3S-1000P"
 			(at 233.68 128.905 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5340,6 +5968,16 @@
 				)
 			)
 		)
+		(property "Function" "3"
+			(at 233.68 128.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 233.68 135.89 0)
 			(show_name no)
@@ -5351,7 +5989,7 @@
 				)
 			)
 		)
-		(property "F_Value" "y^{x}"
+		(property "F_Function" "y^{x}"
 			(at 233.68 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5361,13 +5999,46 @@
 				)
 			)
 		)
-		(property "G_Value" "ABS"
+		(property "G_Function" "ABS"
 			(at 233.68 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 233.68 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 233.68 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 233.68 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5408,8 +6079,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "9"
+		(property "Value" "B3S-1000P"
 			(at 233.68 98.425 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5451,6 +6123,16 @@
 				)
 			)
 		)
+		(property "Function" "9"
+			(at 233.68 98.425 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 233.68 105.41 0)
 			(show_name no)
@@ -5462,7 +6144,7 @@
 				)
 			)
 		)
-		(property "F_Value" "→R"
+		(property "F_Function" "→R"
 			(at 233.68 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5472,13 +6154,46 @@
 				)
 			)
 		)
-		(property "G_Value" "→P"
+		(property "G_Function" "→P"
 			(at 233.68 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 233.68 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 233.68 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 233.68 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5519,8 +6234,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "6"
+		(property "Value" "B3S-1000P"
 			(at 233.68 113.665 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5562,6 +6278,16 @@
 				)
 			)
 		)
+		(property "Function" "6"
+			(at 233.68 113.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 233.68 120.65 0)
 			(show_name no)
@@ -5573,7 +6299,7 @@
 				)
 			)
 		)
-		(property "F_Value" "tan"
+		(property "F_Function" "tan"
 			(at 233.68 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5583,13 +6309,46 @@
 				)
 			)
 		)
-		(property "G_Value" "tan^{-1}"
+		(property "G_Function" "tan^{-1}"
 			(at 233.68 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 233.68 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 233.68 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 233.68 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5717,6 +6476,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 86.36 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 86.36 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 86.36 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f87b46f0-a7cc-4225-b042-d7eac9200d6c")
 		)
@@ -5754,8 +6546,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SST"
+		(property "Value" "B3S-1000P"
 			(at 132.08 52.705 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5797,6 +6590,16 @@
 				)
 			)
 		)
+		(property "Function" "SST"
+			(at 132.08 52.705 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 132.08 59.69 0)
 			(show_name no)
@@ -5808,7 +6611,7 @@
 				)
 			)
 		)
-		(property "F_Value" "FIX"
+		(property "F_Function" "FIX"
 			(at 132.08 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5818,13 +6621,46 @@
 				)
 			)
 		)
-		(property "G_Value" ""
+		(property "G_Function" ""
 			(at 132.08 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 132.08 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 132.08 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 132.08 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5865,8 +6701,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4"
+		(property "Value" "B3S-1000P"
 			(at 162.56 113.665 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5908,6 +6745,16 @@
 				)
 			)
 		)
+		(property "Function" "4"
+			(at 162.56 113.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 162.56 120.65 0)
 			(show_name no)
@@ -5919,7 +6766,7 @@
 				)
 			)
 		)
-		(property "F_Value" "sin"
+		(property "F_Function" "sin"
 			(at 162.56 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5929,13 +6776,46 @@
 				)
 			)
 		)
-		(property "G_Value" "sin^{-1}"
+		(property "G_Function" "sin^{-1}"
 			(at 162.56 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 162.56 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 162.56 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 162.56 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6063,6 +6943,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 55.88 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 55.88 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 55.88 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "042ec603-9d7d-418c-9b86-ff1a78aa5067")
 		)
@@ -6187,6 +7100,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 76.2 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 76.2 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 76.2 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7a621b2a-0d49-4c3f-b291-9afae214cfa4")
 		)
@@ -6224,8 +7170,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "×"
+		(property "Value" "B3S-1000P"
 			(at 132.08 128.905 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6267,6 +7214,16 @@
 				)
 			)
 		)
+		(property "Function" "×"
+			(at 132.08 128.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 132.08 135.89 0)
 			(show_name no)
@@ -6278,7 +7235,7 @@
 				)
 			)
 		)
-		(property "F_Value" "x≠y"
+		(property "F_Function" "x≠y"
 			(at 132.08 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6288,13 +7245,46 @@
 				)
 			)
 		)
-		(property "G_Value" "x≠0"
+		(property "G_Function" "x≠0"
 			(at 132.08 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 132.08 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 132.08 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 132.08 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6335,8 +7325,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Σ+"
+		(property "Value" "B3S-1000P"
 			(at 233.68 67.945 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6378,6 +7369,16 @@
 				)
 			)
 		)
+		(property "Function" "Σ+"
+			(at 233.68 67.945 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 233.68 74.93 0)
 			(show_name no)
@@ -6389,7 +7390,7 @@
 				)
 			)
 		)
-		(property "F_Value" "Σ−"
+		(property "F_Function" "Σ−"
 			(at 233.68 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6399,13 +7400,46 @@
 				)
 			)
 		)
-		(property "G_Value" ""
+		(property "G_Function" ""
 			(at 233.68 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 233.68 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 233.68 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 233.68 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6533,6 +7567,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 66.04 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 66.04 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 66.04 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ad630686-b22b-4b67-915b-3af015761676")
 		)
@@ -6654,6 +7721,39 @@
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "basic"
+			(at 55.88 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 55.88 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 55.88 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6781,6 +7881,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 86.36 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 86.36 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 86.36 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3115769a-ce58-4ad6-8150-717e65644571")
 		)
@@ -6905,6 +8038,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 76.2 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 76.2 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 76.2 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fa474a79-3795-4b07-b5dc-18c75a4236e3")
 		)
@@ -6942,8 +8108,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1"
+		(property "Value" "B3S-1000P"
 			(at 162.56 128.905 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6985,6 +8152,16 @@
 				)
 			)
 		)
+		(property "Function" "1"
+			(at 162.56 128.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 162.56 135.89 0)
 			(show_name no)
@@ -6996,7 +8173,7 @@
 				)
 			)
 		)
-		(property "F_Value" "INT"
+		(property "F_Function" "INT"
 			(at 162.56 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7006,13 +8183,46 @@
 				)
 			)
 		)
-		(property "G_Value" "FRAC"
+		(property "G_Function" "FRAC"
 			(at 162.56 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 162.56 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 162.56 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 162.56 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -7053,8 +8263,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "−"
+		(property "Value" "B3S-1000P"
 			(at 132.08 98.425 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7096,6 +8307,16 @@
 				)
 			)
 		)
+		(property "Function" "−"
+			(at 132.08 98.425 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 132.08 105.41 0)
 			(show_name no)
@@ -7107,7 +8328,7 @@
 				)
 			)
 		)
-		(property "F_Value" "x<y"
+		(property "F_Function" "x<y"
 			(at 132.08 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7117,13 +8338,46 @@
 				)
 			)
 		)
-		(property "G_Value" "x<0"
+		(property "G_Function" "x<0"
 			(at 132.08 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 132.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 132.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 132.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -7251,6 +8505,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 66.04 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 66.04 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 66.04 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "47c84cdd-0595-4458-a988-dd7207865a31")
 		)
@@ -7372,6 +8659,39 @@
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "basic"
+			(at 76.2 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 76.2 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 76.2 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -7499,6 +8819,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 66.04 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 66.04 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 66.04 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c47c3326-dd19-49a8-b83b-fe51bd347e46")
 		)
@@ -7623,6 +8976,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 86.36 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 86.36 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 86.36 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f286b0ce-8b4b-42e6-8053-975e759334ec")
 		)
@@ -7660,8 +9046,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "BST"
+		(property "Value" "B3S-1000P"
 			(at 157.48 52.705 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7703,6 +9090,16 @@
 				)
 			)
 		)
+		(property "Function" "BST"
+			(at 157.48 52.705 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 157.48 59.69 0)
 			(show_name no)
@@ -7714,7 +9111,7 @@
 				)
 			)
 		)
-		(property "F_Value" "SCI"
+		(property "F_Function" "SCI"
 			(at 157.48 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7724,13 +9121,46 @@
 				)
 			)
 		)
-		(property "G_Value" ""
+		(property "G_Function" ""
 			(at 157.48 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 157.48 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 157.48 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 157.48 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -7858,6 +9288,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 76.2 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 76.2 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 76.2 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "71bc2ccd-123b-4829-94b6-19642b28a547")
 		)
@@ -7979,6 +9442,39 @@
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "basic"
+			(at 76.2 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 76.2 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 76.2 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8106,6 +9602,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 55.88 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 55.88 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 55.88 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5dff6767-7aed-4f33-a9c7-83a809319933")
 		)
@@ -8230,6 +9759,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 55.88 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 55.88 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 55.88 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4bbadd74-5ed8-4ffe-9790-4155ecb8daef")
 		)
@@ -8267,8 +9829,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "g"
+		(property "Value" "B3S-1000P"
 			(at 233.68 52.705 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8310,6 +9873,16 @@
 				)
 			)
 		)
+		(property "Function" "g"
+			(at 233.68 52.705 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 233.68 59.69 0)
 			(show_name no)
@@ -8321,7 +9894,7 @@
 				)
 			)
 		)
-		(property "F_Value" ""
+		(property "F_Function" ""
 			(at 233.68 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8331,13 +9904,46 @@
 				)
 			)
 		)
-		(property "G_Value" ""
+		(property "G_Function" ""
 			(at 233.68 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 233.68 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 233.68 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 233.68 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8378,8 +9984,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "STO"
+		(property "Value" "B3S-1000P"
 			(at 182.88 67.945 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8421,6 +10028,16 @@
 				)
 			)
 		)
+		(property "Function" "STO"
+			(at 182.88 67.945 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 182.88 74.93 0)
 			(show_name no)
@@ -8432,7 +10049,7 @@
 				)
 			)
 		)
-		(property "F_Value" ""
+		(property "F_Function" ""
 			(at 182.88 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8442,13 +10059,46 @@
 				)
 			)
 		)
-		(property "G_Value" ""
+		(property "G_Function" ""
 			(at 182.88 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 182.88 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 182.88 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 182.88 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8489,8 +10139,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2"
+		(property "Value" "B3S-1000P"
 			(at 198.12 128.905 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8532,6 +10183,16 @@
 				)
 			)
 		)
+		(property "Function" "2"
+			(at 198.12 128.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 198.12 135.89 0)
 			(show_name no)
@@ -8543,7 +10204,7 @@
 				)
 			)
 		)
-		(property "F_Value" "√x"
+		(property "F_Function" "√x"
 			(at 198.12 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8553,13 +10214,46 @@
 				)
 			)
 		)
-		(property "G_Value" "x^{2}"
+		(property "G_Function" "x^{2}"
 			(at 198.12 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 198.12 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 198.12 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 198.12 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8600,8 +10294,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "EEX"
+		(property "Value" "B3S-1000P"
 			(at 208.28 83.185 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8643,6 +10338,16 @@
 				)
 			)
 		)
+		(property "Function" "EEX"
+			(at 208.28 83.185 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 208.28 90.17 0)
 			(show_name no)
@@ -8654,7 +10359,7 @@
 				)
 			)
 		)
-		(property "F_Value" "REG"
+		(property "F_Function" "REG"
 			(at 208.28 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8664,13 +10369,46 @@
 				)
 			)
 		)
-		(property "G_Value" "RAD"
+		(property "G_Function" "RAD"
 			(at 208.28 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 208.28 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 208.28 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 208.28 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8798,6 +10536,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 86.36 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 86.36 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 86.36 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cadacc27-989e-40b0-993c-98e79a981b17")
 		)
@@ -8835,8 +10606,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "x⇄y"
+		(property "Value" "B3S-1000P"
 			(at 132.08 67.945 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8878,6 +10650,16 @@
 				)
 			)
 		)
+		(property "Function" "x⇄y"
+			(at 132.08 67.945 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 132.08 74.93 0)
 			(show_name no)
@@ -8889,7 +10671,7 @@
 				)
 			)
 		)
-		(property "F_Value" "x"
+		(property "F_Function" "x"
 			(at 132.08 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8899,13 +10681,46 @@
 				)
 			)
 		)
-		(property "G_Value" "%"
+		(property "G_Function" "%"
 			(at 132.08 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 132.08 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 132.08 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 132.08 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8946,8 +10761,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "CHS"
+		(property "Value" "B3S-1000P"
 			(at 182.88 83.185 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8989,6 +10805,16 @@
 				)
 			)
 		)
+		(property "Function" "CHS"
+			(at 182.88 83.185 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 182.88 90.17 0)
 			(show_name no)
@@ -9000,7 +10826,7 @@
 				)
 			)
 		)
-		(property "F_Value" "PRGM"
+		(property "F_Function" "PRGM"
 			(at 182.88 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9010,13 +10836,46 @@
 				)
 			)
 		)
-		(property "G_Value" "DEG"
+		(property "G_Function" "DEG"
 			(at 182.88 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 182.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 182.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 182.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -9057,8 +10916,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "B3S-1000P"
 			(at 162.56 144.145 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9100,6 +10960,16 @@
 				)
 			)
 		)
+		(property "Function" "0"
+			(at 162.56 144.145 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 162.56 151.13 0)
 			(show_name no)
@@ -9111,7 +10981,7 @@
 				)
 			)
 		)
-		(property "F_Value" "→H.MS"
+		(property "F_Function" "→H.MS"
 			(at 162.56 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9121,13 +10991,46 @@
 				)
 			)
 		)
-		(property "G_Value" "→H"
+		(property "G_Function" "→H"
 			(at 162.56 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 162.56 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 162.56 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 162.56 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -9168,8 +11071,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R↓"
+		(property "Value" "B3S-1000P"
 			(at 157.48 67.945 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9211,6 +11115,16 @@
 				)
 			)
 		)
+		(property "Function" "R↓"
+			(at 157.48 67.945 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 157.48 74.93 0)
 			(show_name no)
@@ -9222,7 +11136,7 @@
 				)
 			)
 		)
-		(property "F_Value" "s"
+		(property "F_Function" "s"
 			(at 157.48 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9232,13 +11146,46 @@
 				)
 			)
 		)
-		(property "G_Value" "¹/_{x}"
+		(property "G_Function" "¹/_{x}"
 			(at 157.48 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 157.48 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 157.48 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 157.48 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -9366,6 +11313,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 86.36 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 86.36 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 86.36 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8fad6fc8-a09d-4523-ad4e-9dd7ea2d62c3")
 		)
@@ -9487,6 +11467,39 @@
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "basic"
+			(at 96.52 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 96.52 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 96.52 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -9614,6 +11627,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 66.04 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 66.04 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 66.04 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b896cba8-05c7-4be8-9821-422006cf40b0")
 		)
@@ -9738,6 +11784,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 55.88 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 55.88 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 55.88 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e919cb09-90c6-4e46-ac70-d8c82ed30a54")
 		)
@@ -9775,8 +11854,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "8"
+		(property "Value" "B3S-1000P"
 			(at 198.12 98.425 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9818,6 +11898,16 @@
 				)
 			)
 		)
+		(property "Function" "8"
+			(at 198.12 98.425 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 198.12 105.41 0)
 			(show_name no)
@@ -9829,7 +11919,7 @@
 				)
 			)
 		)
-		(property "F_Value" "log"
+		(property "F_Function" "log"
 			(at 198.12 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9839,13 +11929,46 @@
 				)
 			)
 		)
-		(property "G_Value" "10^{x}"
+		(property "G_Function" "10^{x}"
 			(at 198.12 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 198.12 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 198.12 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 198.12 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -9973,6 +12096,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 66.04 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 66.04 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 66.04 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7310dc62-0ac3-4ae3-9e9c-aceb92498100")
 		)
@@ -10010,8 +12166,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "7"
+		(property "Value" "B3S-1000P"
 			(at 162.56 98.425 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10053,6 +12210,16 @@
 				)
 			)
 		)
+		(property "Function" "7"
+			(at 162.56 98.425 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 162.56 105.41 0)
 			(show_name no)
@@ -10064,7 +12231,7 @@
 				)
 			)
 		)
-		(property "F_Value" "ln"
+		(property "F_Function" "ln"
 			(at 162.56 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10074,13 +12241,46 @@
 				)
 			)
 		)
-		(property "G_Value" "e^{x}"
+		(property "G_Function" "e^{x}"
 			(at 162.56 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 162.56 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 162.56 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 162.56 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -10208,6 +12408,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "basic"
+			(at 96.52 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 96.52 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 96.52 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "be77216f-0e47-4cf1-8fbf-b3a61cf74c46")
 		)
@@ -10245,8 +12478,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "ENTER↑"
+		(property "Value" "B3S-1000P"
 			(at 144.78 83.185 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10288,6 +12522,16 @@
 				)
 			)
 		)
+		(property "Function" "ENTER↑"
+			(at 144.78 83.185 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC PN" "C2733655"
 			(at 144.78 90.17 0)
 			(show_name no)
@@ -10299,7 +12543,7 @@
 				)
 			)
 		)
-		(property "F_Value" "PREFIX"
+		(property "F_Function" "PREFIX"
 			(at 144.78 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10309,13 +12553,46 @@
 				)
 			)
 		)
-		(property "G_Value" ""
+		(property "G_Function" ""
 			(at 144.78 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 144.78 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "243"
+			(at 144.78 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 144.78 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -10440,6 +12717,39 @@
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "basic"
+			(at 76.2 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "4,619,362"
+			(at 76.2 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 76.2 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)

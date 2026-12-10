@@ -170,7 +170,7 @@
 		(layer "F.Fab")
 		(uuid "c4b1db64-da82-4631-8f94-93b9cbc18858")
 	)
-	(fp_text user "${F_Value}"
+	(fp_text user "${F_Function}"
 		(at 0 -6.26 0)
 		(layer "F.Mask")
 		(uuid "feafae53-a8de-4fb6-96db-dcfe519ed608")
@@ -182,7 +182,7 @@
 			)
 		)
 	)
-	(fp_text user "${G_Value}"
+	(fp_text user "${G_Function}"
 		(at 0 4.2 0)
 		(layer "F.Mask")
 		(uuid "80369142-38b0-4b21-96f6-a1a9a4efa3e0")
@@ -205,7 +205,7 @@
 			)
 		)
 	)
-	(fp_text_box "${VALUE}"
+	(fp_text_box "${Function}"
 		(start -3.6 -5.28)
 		(end 3.6 -3.28)
 		(margins 0 0 0 0)

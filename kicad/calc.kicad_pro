@@ -278,39 +278,19 @@
   "erc": {
     "erc_exclusions": [
       [
-        "multiple_net_names|1079500|863600|22591ac3-6aaf-487c-b997-1b57692bffab|75b77fc9-ce02-4c86-9b37-a0b974ed4811|||",
+        "lib_symbol_mismatch|381000|1092200|fe1ad7a1-66ee-4b20-9565-c35c0a514608|00000000-0000-0000-0000-000000000000|||",
         ""
       ],
       [
-        "multiple_net_names|1079500|889000|269860e0-09dd-429e-bf4e-0a6c33e4046d|1be15742-001f-45a9-9734-c69e9c0a987f|||",
+        "lib_symbol_mismatch|381000|1193800|7d797520-2bb5-49af-951a-c1d0a6f6311d|00000000-0000-0000-0000-000000000000|||",
         ""
       ],
       [
-        "multiple_net_names|1079500|939800|33969d84-06d7-4814-b398-127abf06f53f|d5858358-5950-45bb-8150-7a3befa7f45f|||",
+        "multiple_net_names|800100|863600|13fb128e-b6f8-44ef-8613-1734b93ce004|c85681dd-f9f4-47dc-a134-590cb0d2df7e|||",
         ""
       ],
       [
-        "multiple_net_names|723900|812800|1a0ee37e-91b5-4868-9948-23e95623e348|75b77fc9-ce02-4c86-9b37-a0b974ed4811|||",
-        ""
-      ],
-      [
-        "multiple_net_names|723900|812800|22591ac3-6aaf-487c-b997-1b57692bffab|75b77fc9-ce02-4c86-9b37-a0b974ed4811|||",
-        ""
-      ],
-      [
-        "multiple_net_names|723900|838200|9e9302b4-c572-4e4d-a3b0-60f7d589a5ba|1be15742-001f-45a9-9734-c69e9c0a987f|||",
-        ""
-      ],
-      [
-        "multiple_net_names|723900|838200|c1329988-e012-46ac-9dcb-3450b6034881|1be15742-001f-45a9-9734-c69e9c0a987f|||",
-        ""
-      ],
-      [
-        "multiple_net_names|723900|889000|3648657d-8145-44d8-8aa6-cf7957148c95|d5858358-5950-45bb-8150-7a3befa7f45f|||",
-        ""
-      ],
-      [
-        "multiple_net_names|723900|889000|9c530c61-4d14-4664-8489-83b8a7373430|d5858358-5950-45bb-8150-7a3befa7f45f|||",
+        "multiple_net_names|800100|863600|8812cace-287d-42cb-8573-1e4408af37ce|c85681dd-f9f4-47dc-a134-590cb0d2df7e|||",
         ""
       ],
       [
@@ -318,11 +298,27 @@
         ""
       ],
       [
+        "multiple_net_names|800100|889000|50bf83b0-9244-43a7-87f8-5b411ff2bf5c|e07c05a7-3db1-4195-84df-5ffe72da1d39|||",
+        ""
+      ],
+      [
         "multiple_net_names|800100|889000|c19d1120-4a43-4b16-96a8-f9d629763b9f|e07c05a7-3db1-4195-84df-5ffe72da1d39|||",
         ""
       ],
       [
-        "multiple_net_names|800100|939800|60d6119a-abe3-4369-a033-79212c389818|59829aba-8b7c-4277-9627-46b5d759ad03|||",
+        "multiple_net_names|800100|939800|0c131053-5774-4b5f-b5cf-b7a4b834e730|59829aba-8b7c-4277-9627-46b5d759ad03|||",
+        ""
+      ],
+      [
+        "multiple_net_names|800100|939800|2b13c6ac-1ca3-46ae-99d9-0fcb703f2a1a|59829aba-8b7c-4277-9627-46b5d759ad03|||",
+        ""
+      ],
+      [
+        "multiple_net_names|800100|939800|36060850-0601-4e85-a93f-a74edcd0396f|59829aba-8b7c-4277-9627-46b5d759ad03|||",
+        ""
+      ],
+      [
+        "multiple_net_names|800100|939800|674c55c0-5c60-4cad-a35b-1cc34d035709|59829aba-8b7c-4277-9627-46b5d759ad03|||",
         ""
       ]
     ],
@@ -582,9 +578,18 @@
         "clearance": 0.15,
         "name": "3V3",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
+        "tuning_profile": ""
+      },
+      {
+        "clearance": 0.2,
+        "name": "LED",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
         "tuning_profile": ""
       },
       {
@@ -595,7 +600,7 @@
         "microvia_drill": 0.1,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3,
         "tuning_profile": "",
@@ -608,7 +613,7 @@
         "diff_pair_width": 0.6,
         "name": "USB",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.6,
         "tuning_profile": ""
@@ -635,6 +640,10 @@
       {
         "netclass": "3V3",
         "pattern": "*3V3"
+      },
+      {
+        "netclass": "LED",
+        "pattern": "/Display/LED(1|2|3|4)"
       }
     ]
   },
@@ -690,14 +699,38 @@
         },
         {
           "group_by": false,
-          "label": "F_Value",
-          "name": "F_Value",
+          "label": "LCSC PN",
+          "name": "LCSC PN",
           "show": true
         },
         {
           "group_by": false,
-          "label": "G_Value",
-          "name": "G_Value",
+          "label": "LCSC Basic",
+          "name": "LCSC Basic",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Stock",
+          "name": "LCSC Stock",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Function",
+          "name": "Function",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "F_Function",
+          "name": "F_Function",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "G_Function",
+          "name": "G_Function",
           "show": true
         },
         {
@@ -740,7 +773,7 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -768,38 +801,8 @@
         },
         {
           "group_by": false,
-          "label": "LCSC PN",
-          "name": "LCSC PN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MFG PN",
-          "name": "MFG PN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mfg",
-          "name": "Mfg",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mfg PN",
-          "name": "Mfg PN",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "Notes",
           "name": "Notes",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "LCSC Basic",
-          "name": "LCSC Basic",
           "show": false
         },
         {
@@ -822,20 +825,8 @@
         },
         {
           "group_by": false,
-          "label": "MFG",
-          "name": "MFG",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "KLC_S3.3",
           "name": "KLC_S3.3",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "LCSC Stock",
-          "name": "LCSC Stock",
           "show": false
         },
         {
@@ -848,6 +839,42 @@
           "group_by": false,
           "label": "Mfg Link",
           "name": "Mfg Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Voltage",
+          "name": "Voltage",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Checked",
+          "name": "LCSC Checked",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Supplier",
+          "name": "Supplier",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
           "show": false
         }
       ],
@@ -865,7 +892,28 @@
       "dashed_lines_gap_length_ratio": 3.0,
       "default_line_thickness": 6.0,
       "default_text_size": 40.0,
-      "field_names": [],
+      "field_names": [
+        {
+          "name": "Voltage",
+          "url": false,
+          "visible": true
+        },
+        {
+          "name": "LCSC PN",
+          "url": false,
+          "visible": true
+        },
+        {
+          "name": "LCSC Stock",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "LCSC Basic",
+          "url": false,
+          "visible": false
+        }
+      ],
       "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
@@ -899,7 +947,7 @@
         "uuid": "2f6c0304-9be2-4844-91a5-4935883900a0"
       }
     ],
-    "used_designators": "#FLG1-7,#FLG101-105,#FLG201-202,#PWR1-197,#PWR201-226,#PWR501-517,C1-45,C101-129,C201-204,C501-504,D1-47,D101-133,J1-12,J101-112,J201-203,J501,JP1-12,JP101-108,JP501-502,L1-2,L101,NT1,Q1-4,Q101-104,Q201-203,R1-29,R101-122,R201-210,R501-502,SW1-60,SW101-134,SW201,U1-7,U101-106,U201-203,U501,Y1-2,Y101",
+    "used_designators": "#FLG1-7,#FLG101-105,#FLG201-202,#PWR1-197,#PWR201-228,#PWR501-517,#PWR519-520,BT1,C1-45,C101-129,C201-204,C501-504,D1-47,D101-133,J1-12,J101-112,J201-203,J501,JP1-12,JP101-108,JP501-502,L1-2,L101,NT1,Q1-4,Q101-104,Q201-203,R1-29,R101-122,R201-210,R501-502,SW1-60,SW101-134,SW201,U1-7,U101-106,U201-203,U501,Y1-2,Y101",
     "variants": [
       {
         "name": "PCBA"

@@ -4210,16 +4210,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 81.28) (xy 81.28 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b89f621a-d0fd-4880-a79f-bbcc225406e8")
-	)
-	(wire
-		(pts
 			(xy 78.74 50.8) (xy 81.28 50.8)
 		)
 		(stroke
@@ -4337,6 +4327,16 @@
 			(type default)
 		)
 		(uuid "cf4fe92e-07a4-47db-bcf7-9b620bdb25cb")
+	)
+	(wire
+		(pts
+			(xy 81.28 81.28) (xy 81.28 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0297dd5-98a6-42f3-819b-88e4833312ba")
 	)
 	(wire
 		(pts
@@ -5009,6 +5009,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "extended"
+			(at 191.77 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "18,598"
+			(at 191.77 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 191.77 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2393ed18-cd59-4ff5-a5ed-3341d6861a77")
 		)
@@ -5503,6 +5536,39 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "extended"
+			(at 160.02 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "1,635"
+			(at 160.02 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 160.02 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3ec85afc-3834-4b5d-ac0c-239803dc8b4d")
 		)
@@ -5614,7 +5680,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Stock" "46,838,012"
+		(property "LCSC Stock" "38,822,909"
 			(at 177.8 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5625,7 +5691,7 @@
 				)
 			)
 		)
-		(property "MFG" "Samsung"
+		(property "Manufacturer" "Samsung"
 			(at 177.8 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5680,18 +5746,7 @@
 				)
 			)
 		)
-		(property "Mfg" ""
-			(at 177.8 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Mfg PN" ""
+		(property "MPN" ""
 			(at 177.8 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5754,6 +5809,28 @@
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 177.8 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 177.8 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5858,7 +5935,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "84d91537-d4f1-41e5-af78-6ea576f7dbec")
 		(property "Reference" "JP1"
@@ -6241,7 +6318,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Stock" "46,838,012"
+		(property "LCSC Stock" "38,822,909"
 			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6252,7 +6329,7 @@
 				)
 			)
 		)
-		(property "MFG" "Samsung"
+		(property "Manufacturer" "Samsung"
 			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6307,18 +6384,7 @@
 				)
 			)
 		)
-		(property "Mfg" ""
-			(at 99.06 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Mfg PN" ""
+		(property "MPN" ""
 			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6384,6 +6450,28 @@
 				)
 			)
 		)
+		(property "Voltage" "16V"
+			(at 99.06 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 99.06 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "13d0a551-45d1-4372-8670-12fa9649a87c")
 		)
@@ -6421,7 +6509,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "22u"
 			(at 97.79 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6521,6 +6609,50 @@
 				)
 			)
 		)
+		(property "LCSC Basic" "extended"
+			(at 93.98 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Stock" "447"
+			(at 93.98 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 93.98 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 93.98 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0946feee-bcb4-49ba-ba1d-685364b017c1")
 		)
@@ -6544,7 +6676,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "9e3094e9-e6c9-493e-b93f-aeb0e2d338eb")
 		(property "Reference" "R21"
@@ -6558,7 +6690,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "DNP"
+		(property "Value" ""
 			(at 191.77 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6601,7 +6733,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "DNP"
+		(property "LCSC PN" ""
 			(at 191.77 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6648,6 +6780,38 @@
 		)
 		(property "Mfg Link" ""
 			(at 191.77 106.68 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 191.77 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Stock" ""
+			(at 191.77 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" ""
+			(at 191.77 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6750,7 +6914,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Stock" "46,838,012"
+		(property "LCSC Stock" "38,822,909"
 			(at 111.76 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6761,7 +6925,7 @@
 				)
 			)
 		)
-		(property "MFG" "Samsung"
+		(property "Manufacturer" "Samsung"
 			(at 111.76 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6816,18 +6980,7 @@
 				)
 			)
 		)
-		(property "Mfg" ""
-			(at 111.76 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Mfg PN" ""
+		(property "MPN" ""
 			(at 111.76 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6890,6 +7043,28 @@
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 111.76 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Checked" "2026-12-09"
+			(at 111.76 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6997,7 +7172,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c3c91410-463a-4d32-9979-2267680ea4a0")
 		(property "Reference" "J5"
 			(at 73.66 31.75 0)
@@ -7009,7 +7183,7 @@
 				)
 			)
 		)
-		(property "Value" "E26RE-RW300-N_SPI3"
+		(property "Value" "FH34SRJ-45S-0.5SH(50)"
 			(at 73.66 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7061,6 +7235,61 @@
 				(font
 					(size 1.016 1.016)
 				)
+			)
+		)
+		(property "Voltage" ""
+			(at 73.66 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC PN" "C3170034"
+			(at 76.2 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+					(thickness 0.0794)
+				)
+				(justify right)
+			)
+		)
+		(property "LCSC Stock" "2,855"
+			(at 73.66 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC Basic" "extended"
+			(at 73.66 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Function" "E26RE-RW300-N (SPI3)"
+			(at 66.04 93.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify top)
 			)
 		)
 		(pin "35"
@@ -7374,7 +7603,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "e944350e-50a8-4c2a-ad0c-f5f5365b2c5d")
 		(property "Reference" "JP2"
@@ -7387,7 +7616,7 @@
 				)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" ""
 			(at 180.34 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7397,7 +7626,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 180.34 106.68 0)
 			(hide yes)
 			(show_name no)
