@@ -21,11 +21,11 @@ endif()
 # ====================================================================================
 
 list(APPEND PICO_BOARD_HEADER_DIRS ${CMAKE_CURRENT_LIST_DIR}/boards)
-set(PICO_BOARD bike_v1 CACHE STRING "Board type")
+set(PICO_BOARD calc_v1 CACHE STRING "Board type")
 
 include(pico_sdk_import.cmake)
 
-project(pico_bike C CXX ASM)
+project(pico_calc C CXX ASM)
 
 pico_sdk_init()
 
@@ -43,8 +43,4 @@ macro(print_size target)
         COMMAND ${CMAKE_COMMAND} -E echo ""
         VERBATIM)
 endmacro()
-
-add_subdirectory(calc_v1)
-add_subdirectory(blink)
-add_subdirectory(libraries)
 
