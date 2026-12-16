@@ -4,3 +4,4 @@ build_v1/
 build_v0/
 .vscode/
 logs/
+build/
