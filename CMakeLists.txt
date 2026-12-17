@@ -44,3 +44,4 @@ macro(print_size target)
         VERBATIM)
 endmacro()
 
+add_subdirectory(blink)
