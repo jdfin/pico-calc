@@ -1,3 +1,6 @@
 [submodule "libraries/misc"]
 	path = libraries/misc
 	url = git@github.com:jdfin/pico-libraries-misc.git
+[submodule "libraries/framebuffer"]
+	path = libraries/framebuffer
+	url = git@github.com:jdfin/pico-libraries-framebuffer.git
