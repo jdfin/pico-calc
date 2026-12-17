@@ -1,0 +1,3 @@
+[submodule "libraries/misc"]
+	path = libraries/misc
+	url = git@github.com:jdfin/pico-libraries-misc.git
