@@ -1,0 +1,18 @@
+
+add_library(calculator INTERFACE)
+
+target_sources(calculator INTERFACE
+    ${CMAKE_CURRENT_LIST_DIR}/src/battery.cpp
+)
+
+target_include_directories(calculator INTERFACE
+    ${CMAKE_CURRENT_LIST_DIR}/include
+)
+
+target_link_libraries(calculator INTERFACE
+    pico_stdlib
+    hardware_adc
+    hardware_gpio
+)
+
+add_subdirectory(test)
