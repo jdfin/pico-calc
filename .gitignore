@@ -4,3 +4,10 @@ build_v0/
 .vscode/
 logs/
 build/
+
+# KiCad lock, autosave and backup files
+*.lck
+_autosave-*
+*-backups/
+*.bak
+fp-info-cache
