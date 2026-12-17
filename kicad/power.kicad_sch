@@ -3858,6 +3858,17 @@
 		)
 		(uuid "31781c8b-b17b-434f-8d92-5e23c9bf9d4d")
 	)
+	(text "PWR_KEEP=1\nenables BATT2"
+		(exclude_from_sim no)
+		(at 142.24 58.42 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right top)
+		)
+		(uuid "65a48af5-450e-42b3-98e6-850ae70e3983")
+	)
 	(text "PWR_SW=0 when\nswitch is on\n(pullup reqd)"
 		(exclude_from_sim no)
 		(at 40.64 124.46 0)
@@ -4605,16 +4616,6 @@
 			(type default)
 		)
 		(uuid "87697cc1-9586-4782-b7f1-c3da5006e80f")
-	)
-	(wire
-		(pts
-			(xy 142.24 53.34) (xy 142.24 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "881f0c47-7721-405d-9c0b-b7b3869d6e5e")
 	)
 	(wire
 		(pts
@@ -5395,6 +5396,30 @@
 		(uuid "383e652f-b013-4051-a197-8a59a48ce72b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 53.2745 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "PWR_KEEP"
+		(shape input)
+		(at 142.24 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "6db1f503-d917-4521-a7e3-8fe4b17913a8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.0145 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9845,84 +9870,6 @@
 			(project "calc"
 				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/9f8457b2-9cd4-4242-baee-6cd787c30592"
 					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 142.24 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "811432eb-e028-428d-848a-3d27f25abfab")
-		(property "Reference" "#PWR0203"
-			(at 142.24 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 141.732 50.546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 142.24 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 142.24 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 142.24 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9313832e-48d9-4ec4-b7db-9c76b85ebc1b")
-		)
-		(instances
-			(project "calc"
-				(path "/2f6c0304-9be2-4844-91a5-4935883900a0/9f8457b2-9cd4-4242-baee-6cd787c30592"
-					(reference "#PWR0203")
 					(unit 1)
 				)
 			)
