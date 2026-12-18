@@ -1,6 +1,8 @@
 #pragma once
 
 #include <cstdint>
+//
+#include "hardware/gpio.h"
 
 // A slide switch that pulls its GPIO low when on.
 //
@@ -25,7 +27,7 @@ public:
     void setup();
 
     // true = switch is on (pin low), false = off (pin high)
-    bool on() const;
+    bool on() const { return !gpio_get(_gpio); }
 
 private:
 

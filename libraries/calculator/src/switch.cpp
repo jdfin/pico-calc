@@ -11,9 +11,3 @@ void Switch::setup()
     gpio_set_dir(_gpio, GPIO_IN);
     gpio_pull_up(_gpio);
 }
-
-
-bool Switch::on() const
-{
-    return !gpio_get(_gpio);
-}
