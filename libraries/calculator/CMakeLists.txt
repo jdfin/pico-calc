@@ -3,7 +3,7 @@ add_library(calculator INTERFACE)
 
 target_sources(calculator INTERFACE
     ${CMAKE_CURRENT_LIST_DIR}/src/battery.cpp
-    ${CMAKE_CURRENT_LIST_DIR}/src/switch.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/src/input.cpp
 )
 
 target_include_directories(calculator INTERFACE

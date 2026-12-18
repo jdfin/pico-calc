@@ -9,7 +9,7 @@
 #include "misc/stdio_extra.h"
 //
 #include "calculator/battery.h"
-#include "calculator/switch.h"
+#include "calculator/input.h"
 
 // Samples the battery continuously and prints the averaged voltage once per
 // second.
@@ -29,7 +29,7 @@ static constexpr uint32_t print_interval_ms = 1000;
 // abort callback for stdiox_wait_usb_cb: give up if the power switch is off
 static bool sw_is_off(void *arg)
 {
-    return !static_cast<const Switch *>(arg)->on();
+    return !static_cast<const Input *>(arg)->asserted();
 }
 
 
@@ -39,7 +39,7 @@ int main()
     gpio_set_dir(PIN_PWR_KEEP, GPIO_OUT);
     gpio_put(PIN_PWR_KEEP, 1);
 
-    Switch pwr_sw(PIN_PWR_SW);
+    Input pwr_sw(PIN_PWR_SW);
     pwr_sw.setup();
 
     // If the switch is turned off before USB connects, stop waiting and fall
@@ -63,7 +63,7 @@ int main()
 
         batt.loop();
 
-        const bool sw_on = pwr_sw.on();
+        const bool sw_on = pwr_sw.asserted();
         if (sw_on != keep) {
             keep = sw_on;
             gpio_put(PIN_PWR_KEEP, keep);

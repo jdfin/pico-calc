@@ -18,19 +18,19 @@ target_link_libraries(battery_test PRIVATE
 pico_add_extra_outputs(battery_test)
 print_size(battery_test)
 
-# switch_test
+# input_test
 
-add_executable(switch_test switch_test.cpp)
+add_executable(input_test input_test.cpp)
 
-pico_enable_stdio_uart(switch_test 0)
-pico_enable_stdio_usb(switch_test 1)
+pico_enable_stdio_uart(input_test 0)
+pico_enable_stdio_usb(input_test 1)
 
-target_link_libraries(switch_test PRIVATE
+target_link_libraries(input_test PRIVATE
     pico_stdlib
     pico_stdio_usb
     calculator
     misc
 )
 
-pico_add_extra_outputs(switch_test)
-print_size(switch_test)
+pico_add_extra_outputs(input_test)
+print_size(input_test)
