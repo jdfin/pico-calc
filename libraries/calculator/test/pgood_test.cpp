@@ -1,7 +1,7 @@
-#include "hardware/gpio.h"
 #include "pico/stdlib.h"
 //
 #include "calculator/input.h"
+#include "calculator/output.h"
 
 // The status LED follows PGOOD: LED on = USB power present, off = not.
 //
@@ -12,15 +12,14 @@
 
 int main()
 {
-    gpio_init(PIN_STATUS_LED);
-    gpio_set_dir(PIN_STATUS_LED, GPIO_OUT);
-    gpio_put(PIN_STATUS_LED, 0);
+    Output status_led(PIN_STATUS_LED);
+    status_led.setup(false);
 
     Input pgood(PIN_PGOOD);
     pgood.setup();
 
     while (true)
-        gpio_put(PIN_STATUS_LED, pgood.asserted()); // high = LED on
+        status_led.set(pgood.asserted());
 
     return 0;
 }

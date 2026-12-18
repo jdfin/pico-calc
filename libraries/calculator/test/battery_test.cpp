@@ -1,7 +1,6 @@
 #include <cstdint>
 #include <cstdio>
 //
-#include "hardware/gpio.h"
 #include "pico/stdio.h"
 #include "pico/stdlib.h"
 #include "pico/time.h"
@@ -10,6 +9,7 @@
 //
 #include "calculator/battery.h"
 #include "calculator/input.h"
+#include "calculator/output.h"
 
 // Samples the battery continuously and prints the averaged voltage once per
 // second.
@@ -35,9 +35,8 @@ static bool sw_is_off(void *arg)
 
 int main()
 {
-    gpio_init(PIN_PWR_KEEP);
-    gpio_set_dir(PIN_PWR_KEEP, GPIO_OUT);
-    gpio_put(PIN_PWR_KEEP, 1);
+    Output pwr_keep(PIN_PWR_KEEP);
+    pwr_keep.setup(true);
 
     Input pwr_sw(PIN_PWR_SW);
     pwr_sw.setup();
@@ -66,7 +65,7 @@ int main()
         const bool sw_on = pwr_sw.asserted();
         if (sw_on != keep) {
             keep = sw_on;
-            gpio_put(PIN_PWR_KEEP, keep);
+            pwr_keep.set(keep);
             printf("power switch %s: PWR_KEEP %s\n", keep ? "on" : "off",
                    keep ? "high" : "released");
         }
