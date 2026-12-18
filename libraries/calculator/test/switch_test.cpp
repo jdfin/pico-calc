@@ -29,17 +29,17 @@ int main()
     sleep_ms(10); // let the pull-ups settle before the first read
 
     bool pwr_prev = !pwr_sw.on(); // force a print at startup
-    bool prog_prev = !run_sw.on();
+    bool run_prev = !run_sw.on();
 
     while (true) {
 
         const bool pwr = pwr_sw.on();
-        const bool prog = run_sw.on();
+        const bool run = run_sw.on();
 
-        if (pwr != pwr_prev || prog != prog_prev) {
-            printf("pwr=%s prog=%s\n", pwr ? "on" : "off", prog ? "on" : "off");
+        if (pwr != pwr_prev || run != run_prev) {
+            printf("pwr=%s run=%s\n", pwr ? "on" : "off", run ? "on" : "off");
             pwr_prev = pwr;
-            prog_prev = prog;
+            run_prev = run;
         }
 
         sleep_ms(10);
