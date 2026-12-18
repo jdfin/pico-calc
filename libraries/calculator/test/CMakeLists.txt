@@ -34,3 +34,18 @@ target_link_libraries(input_test PRIVATE
 
 pico_add_extra_outputs(input_test)
 print_size(input_test)
+
+# pgood_test
+
+add_executable(pgood_test pgood_test.cpp)
+
+pico_enable_stdio_uart(pgood_test 0)
+pico_enable_stdio_usb(pgood_test 0)
+
+target_link_libraries(pgood_test PRIVATE
+    pico_stdlib
+    calculator
+)
+
+pico_add_extra_outputs(pgood_test)
+print_size(pgood_test)
