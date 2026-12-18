@@ -12,7 +12,7 @@
 #include "calculator/output.h"
 
 // Samples the battery continuously and prints the averaged voltage once per
-// second.
+// second, along with whether the battery is charging.
 //
 // BATT2 only works while PWR_KEEP is high (it also switches the battery-sense
 // divider on), so this test drives PWR_KEEP high first thing. It follows the
@@ -40,6 +40,9 @@ int main()
 
     Input pwr_sw(PIN_PWR_SW);
     pwr_sw.setup();
+
+    Input charge(PIN_CHARGE);
+    charge.setup();
 
     // If the switch is turned off before USB connects, stop waiting and fall
     // through to the main loop, which releases PWR_KEEP.
@@ -75,7 +78,12 @@ int main()
 
         next_ms += print_interval_ms;
 
-        printf("%d mV (%lu samples)\n", batt.mv(), (unsigned long)batt.samples());
+        // CHARGE is only meaningful while PWR_KEEP is asserted (SYSOFF low)
+        printf("%d mV (%lu samples) %s\n", batt.mv(),
+               (unsigned long)batt.samples(),
+               !keep ? "charge n/a"
+               : charge.asserted() ? "charging"
+                                   : "not charging");
     }
 
     return 0;

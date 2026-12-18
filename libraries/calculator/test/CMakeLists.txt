@@ -49,3 +49,18 @@ target_link_libraries(pgood_test PRIVATE
 
 pico_add_extra_outputs(pgood_test)
 print_size(pgood_test)
+
+# pwr_keep_test
+
+add_executable(pwr_keep_test pwr_keep_test.cpp)
+
+pico_enable_stdio_uart(pwr_keep_test 0)
+pico_enable_stdio_usb(pwr_keep_test 0)
+
+target_link_libraries(pwr_keep_test PRIVATE
+    pico_stdlib
+    calculator
+)
+
+pico_add_extra_outputs(pwr_keep_test)
+print_size(pwr_keep_test)
