@@ -80,7 +80,7 @@ pico_board_cmake_set_default(PICO_RP2350_A2_SUPPORTED, 1)
 #define PIN_KBD_COL_0 21
 #define PIN_KBD_COL_COUNT 5 // columns are GPIO21..GPIO25
 
-// PROG switch
-#define PIN_PROG_SW 27
+// RUN switch
+#define PIN_RUN_SW 27
 
 #endif
