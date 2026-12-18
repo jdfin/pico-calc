@@ -5798,7 +5798,7 @@
 		)
 		(uuid "c4731ec3-5066-461d-a100-7ff5bc036bf6")
 	)
-	(text "PROG_SW=0 when\nprog/run switch on\n(pullup reqd)"
+	(text "RUN_SW=0 when\nprog/run switch on\n(pullup reqd)"
 		(exclude_from_sim no)
 		(at 238.76 142.24 0)
 		(effects
@@ -8364,7 +8364,7 @@
 			)
 		)
 	)
-	(global_label "PROG_SW"
+	(global_label "RUN_SW"
 		(shape output)
 		(at 238.76 147.32 180)
 		(fields_autoplaced yes)
@@ -8376,7 +8376,7 @@
 		)
 		(uuid "4d18ad42-05ba-4337-91d7-63bf8cc43e8b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.3569 147.32 0)
+			(at 230.3245 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8388,7 +8388,7 @@
 			)
 		)
 	)
-	(global_label "PROG_SW"
+	(global_label "RUN_SW"
 		(shape input)
 		(at 132.08 147.32 0)
 		(fields_autoplaced yes)
@@ -8400,7 +8400,7 @@
 		)
 		(uuid "55edec10-023c-494f-a1fd-52182410bf6e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 141.4831 147.32 0)
+			(at 140.5155 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
