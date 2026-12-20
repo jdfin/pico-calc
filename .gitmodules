@@ -4,3 +4,6 @@
 [submodule "libraries/framebuffer"]
 	path = libraries/framebuffer
 	url = git@github.com:jdfin/pico-libraries-framebuffer.git
+[submodule "libraries/audio"]
+	path = libraries/audio
+	url = git@github.com:jdfin/pico-libraries-audio.git
