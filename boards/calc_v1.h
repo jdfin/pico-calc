@@ -65,13 +65,16 @@ pico_board_cmake_set_default(PICO_RP2350_A2_SUPPORTED, 1)
 #define PIN_DISP_CS 9
 #define PIN_DISP_SCL 10
 #define PIN_DISP_SDA 11
-// DISP_BL drives the CAT4104 EN/PWM input. Its PWM slice (6) belongs to audio,
-// which runs it at a ~146-586 kHz carrier. Never give GPIO12 the PWM function:
-// dim the backlight with PIO instead.
+// DISP_BL drives the CAT4104 EN/PWM input. It is dimmed with hardware PWM
+// (slice 6, channel A), at whatever frequency the CAT4104 likes (100 Hz-5 kHz).
+// Channel B of the same slice is GPIO13 (AUDIO_PWM), which is a PIO pin, so the
+// audio does not use or share this slice; just never give GPIO13 the PWM
+// function.
 #define PIN_DISP_BL 12
 
-// Audio: PWM slice 6 channel B -> RC filter -> PAM8302A. The amp enables
-// itself while this pin toggles (D131/C33/R25); there is no separate SD pin.
+// Audio: a PIO state machine (libraries/audio) -> RC filter -> PAM8302A. The
+// amp enables itself while this pin toggles (D2/R26/C33/R25); there is no
+// separate SD pin.
 #define PIN_AUDIO_PWM 13
 
 // Keyboard matrix: 7 rows x 5 columns

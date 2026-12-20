@@ -1,10 +1,69 @@
 # Audio and backlight: which one gets hardware PWM, which gets PIO?
 
-Status: design note, 2026-12-16 (revised after reading `~/pico-extras`).
-Written as if starting from scratch; nothing in `audio/` or `audio_test/` is
-assumed to work. Claims come from `~/.pico-sdk/sdk/2.2.0`, `~/pico-examples`
-and `~/pico-extras`; claims about parts I could not check are marked
+Status: design note, written 2026-12-16 (revised after reading `~/pico-extras`),
+**decision recorded 2026-12-20** (see "Decision" just below). The analysis
+after that is the reasoning as it stood before the decision; places where
+later work settled something that was open are marked **(resolved)**. The
+original claims came from `~/.pico-sdk/sdk/2.2.0`, `~/pico-examples` and
+`~/pico-extras`; claims about parts that could not be checked are marked
 **(unverified)**.
+
+## Decision (2026-12-20)
+
+**Audio on PIO, backlight on hardware PWM** (Option B below), but with our own
+PIO program, not `pico_audio_pwm`.
+
+- **Audio** is `libraries/audio` (its own repo, `pico-libraries-audio`). One
+  PIO state machine runs an 8-bit PWM program (`src/audio.pio`); a DMA channel,
+  paced by a DMA timer at 16 kHz, copies 8-bit samples straight from flash into
+  its FIFO. The carrier is `clk_sys / 515`, about 291 kHz at 150 MHz. The
+  system clock does not have to be changed. The PIO state machine, DMA channel
+  and DMA timer are claimed dynamically.
+- **Backlight** stays on hardware PWM: `DISP_BL` (GPIO12) is slice 6 channel A,
+  driven as `Tft` already does with `pwm_set_gpio_level()`. With audio on PIO,
+  `AUDIO_PWM` (GPIO13) is no longer a PWM pin, so nothing else uses slice 6 and
+  the backlight can pick any frequency (the CAT4104 wants 100 Hz to 5 kHz).
+  There is no PIO backlight program and no `Tft` change. **Working:** the
+  backlight on hardware PWM has been observed to work on the board. It has not
+  been run at the same time as audio playing, but there is nothing to
+  interfere: the two share no hardware (GPIO13 is a PIO pin, slice 6 is the
+  backlight's alone). The one coupling left is electrical (backlight current
+  pulses on the supply showing up as a buzz in the audio, if the dimming
+  frequency is audible); listen for it when both are running.
+- **Why not `pico_audio_pwm`:** it takes buffers the CPU fills, converts them to
+  32-bit command words (so sounds pre-encoded in flash would take 4 bytes per
+  sample instead of 1) and runs at a fixed 22.058 kHz that only holds with a
+  48 MHz PIO clock. Its own `sine_wave` example calls `set_sys_clock_48mhz()`.
+  That does not fit "DMA straight from flash" and "don't change the system
+  clock". It was still worth having: running its `sine_wave` example on the
+  calculator (built against `~/pico-extras`, since removed from this repo)
+  proved the audio hardware. The carrier showed 353 kHz (48 MHz / 136) with
+  varying duty, the RC filter output was the expected sine, and the PAM8302A
+  gave a good tone into a 4 ohm speaker.
+- **Measured and datasheet numbers worth keeping:**
+  - Filter: R23 10 kohm in series, C30 10 nF and R24 1.2 kohm to ground,
+    then C31 100 nF into the amp. The divider is 1.2 / 11.2, so the DC level at
+    `AUD_FILT` is about 0.18 V at mid-level and a half-scale sine is about
+    0.18 V p-p. At `AMP_INP`, 150 mV p-p was measured, as predicted.
+  - PAM8302A: fixed gain 23.5 dB (about 15x), internal input resistance
+    10 kohm, input bias about VDD/2, internal oscillator 250 kHz typical
+    (200 to 300 kHz), SD pin needs 1.2 V or more, quiescent current about 4 mA.
+    So half scale gives roughly 2.2 V p-p across the speaker, and full scale
+    roughly 4.4 V p-p.
+  - **Risk:** the PIO carrier (about 291 kHz) is close to the amp's own
+    oscillator (about 250 kHz; the sample example's 353 kHz carrier was similarly
+    close). The burst-within-burst structure seen on a speaker pin may be
+    beating between the two (not confirmed). It is probably inaudible, but if a
+    whine shows up, the carrier is the first thing to change. A higher carrier means fewer PWM bits
+    (7 bits at about 580 kHz).
+- **Pops:** the amp wakes only while the pin toggles (D2, R25, C33), and the
+  filter DC level is AC-coupled into a 15x amp, so a step in the PWM average is
+  a loud thump. `libraries/audio` ramps the PWM level between 0 and mid-level
+  over 40 ms on wake and sleep, and ramps in and out of every sound.
+
+`boards/calc_v1.h` used to say "Never give GPIO12 the PWM function: dim the
+backlight with PIO instead." It has been changed to match this decision
+(GPIO12 is hardware PWM; GPIO13 is a PIO pin).
 
 **Key finding from pico-extras:** the only audio-over-PWM library in these
 repos, `pico_audio_pwm`, is implemented with **PIO**, not the hardware PWM
@@ -25,8 +84,9 @@ Both channels of a slice share one counter, so they share **wrap** (period) and
 on both pins, the backlight is forced to the audio carrier frequency and to the
 audio's counter range.
 
-`calc_v1.h` already records the decision "dim the backlight with PIO instead."
-This note is the reasoning behind that, and what the alternatives would cost.
+`calc_v1.h` recorded the earlier decision "dim the backlight with PIO instead."
+This note was the reasoning behind that and what the alternatives would cost.
+That decision has since been reversed (see "Decision" above).
 
 The two loads want very different PWM:
 
@@ -139,11 +199,13 @@ is a library, with its dependencies and limits.
   that needs more bandwidth.
 - It's written around streamed buffers, not triggered sound effects, so the
   sample store, fades and amplifier timing would still be your code on top.
-- **(Unverified)** the library never sets a PIO clock divider in the files I
-  read, and its comments assume roughly a 48 MHz PIO clock. At the RP2350's
-  150 MHz `clk_sys` the real rates may differ, so check how the divider and
-  `sample_freq` are meant to relate before relying on 22 kHz.
-- The library has not been checked on RP2350 with SDK 2.2.0 **(unverified)**.
+- **(Resolved)** the library never sets a PIO clock divider, and the rates
+  assume a 48 MHz PIO clock (its example calls `set_sys_clock_48mhz()`). At the
+  RP2350's default 150 MHz the carrier and sample rate would be about 3 times
+  higher. The carrier measured on the board was 353 kHz with the clock at
+  48 MHz, as expected (48 MHz / 136).
+- **(Resolved)** the library builds for RP2350 with SDK 2.3.1 and runs on the
+  calculator board.
 
 ### C. Both on hardware PWM, sharing slice 6
 
@@ -189,7 +251,7 @@ Only workable if one frequency suits both loads.
 | New code | PIO backlight + `Tft` hook + own audio path | adapt `pico_audio_pwm` + own effects layer | own audio path | none |
 | Risk | Low-medium (write DMA/PWM audio) | Medium (RP2350 port, clock divider) | Medium (coupling) | None |
 
-## Recommendation
+## Recommendation (as written 2026-12-16; superseded by the decision above)
 
 The pico-extras finding makes this closer than I first wrote, but I would
 still lean to Option A, with B a credible alternative.
@@ -211,25 +273,34 @@ dependency matters more. Use D (plain on/off backlight) until either is built.
 
 ## Things to check before committing to it
 
+(Status on 2026-12-20 is in the notes marked "now".)
+
 1. **CAT4104 datasheet (checked):** accurate linear dimming for 100 Hz-5 kHz
    down to 1% duty; up to 50 kHz is supported only for duty above 10%. Held
    low for about 4 ms it enters shutdown. So the backlight period should be
    100 Hz-5 kHz, and the audio carrier (hundreds of kHz) is far outside the
    range, which rules out C.
-2. **Audio carrier:** choose it from the RC filter corner and the PAM8302A
+2. **Audio carrier** (now: about 291 kHz from our own PIO program; filter
+   corner about 15 kHz; amp oscillator 250 kHz typical, which is close, see
+   "Decision"): choose it from the RC filter corner and the PAM8302A
    (not from the existing `audio.c` comments, which are an untested design
    input). If considering B, also check that the library's roughly 350 kHz
    carrier suits that RC filter, and how its PIO clock divider is set at
    150 MHz.
 2a. **If considering B:** build `pico_audio_pwm` for RP2350 under SDK 2.2.0
    and confirm the 22 kHz rate on a scope or logic analyser before designing
-   around it.
+   around it. (Now: done; it builds under SDK 2.3.1 and the 353 kHz carrier at
+   a 48 MHz clock was seen on the board. Not used in the end.)
 3. **PIO budget:** after the display (`spi3.pio`), status LED (`ws2812`) and
    backlight programs are all loaded, confirm each block's 32-instruction
-   memory and the 4 state machines per block are not exhausted.
+   memory and the 4 state machines per block are not exhausted. (Now: the
+   backlight needs no PIO. Audio uses 1 state machine and 7 instructions, and is
+   claimed dynamically.)
 4. **Pin state on exit/reset:** decide what the backlight pin should do if the
    backlight state machine is stopped (CAT4104 EN may need a pull-down or
-   pull-up so a stopped state machine leaves a known state).
+   pull-up so a stopped state machine leaves a known state). (Now: no backlight
+   state machine. The audio pin is driven low from the CPU whenever audio is
+   asleep, which also lets the amp shut itself off.)
 
 ## References
 
