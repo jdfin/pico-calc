@@ -64,8 +64,16 @@ Two slide switches: OFF/ON, and PRGM/RUN.
 **Power-on:** stack, registers 0; FIX 2; DEG; program memory all `GTO 00`
 (13 00). There is no continuous memory: off clears everything.
 
-**(inference)** Decimal (BCD-style) arithmetic is needed to match rounding;
-binary doubles would differ in last digits and in x=y tests.
+**Our approach (not from the handbook):** compute in doubles, then round every
+result to 10 significant digits. BCD isn't needed. With that:
+- x=y compares exactly; no tolerance.
+- Add and subtract also round to the last decimal place the operands had, or
+  1.000000001 − 1 gives 1.000000083e-9 instead of 1e-9.
+- In DEG and GRD, reduce the angle before converting to radians (sin 180° = 0).
+- Format the display from the 10-digit decimal digits, not the raw double
+  (1.005 in FIX 2 is 1.01).
+- Use π = 3.141592654.
+- The last digit may still differ from decimal arithmetic near exact ties.
 
 ## 3. Stack (p.35-47, 111)
 
