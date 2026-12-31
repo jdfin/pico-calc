@@ -7,3 +7,6 @@
 [submodule "libraries/audio"]
 	path = libraries/audio
 	url = git@github.com:jdfin/pico-libraries-audio.git
+[submodule "libraries/fram"]
+	path = libraries/fram
+	url = git@github.com:jdfin/pico-libraries-fram.git
