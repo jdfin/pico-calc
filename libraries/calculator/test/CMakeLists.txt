@@ -64,3 +64,20 @@ target_link_libraries(pwr_keep_test PRIVATE
 
 pico_add_extra_outputs(pwr_keep_test)
 print_size(pwr_keep_test)
+
+# kbd_test
+
+add_executable(kbd_test kbd_test.cpp)
+
+pico_enable_stdio_uart(kbd_test 0)
+pico_enable_stdio_usb(kbd_test 1)
+
+target_link_libraries(kbd_test PRIVATE
+    pico_stdlib
+    pico_stdio_usb
+    calculator
+    misc
+)
+
+pico_add_extra_outputs(kbd_test)
+print_size(kbd_test)
